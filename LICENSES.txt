@@ -1,4 +1,38 @@
-Plants, trees and other models: Poly Haven (CC0).
+# Free models, textures and skies used in this game
+
+All of these are CC0 (public domain): they may be used, changed and sold in a game, and no credit is required.
+
+| What | Where in the game | From |
+|---|---|---|
+| kloofendal_48d_partly_cloudy_puresky | the real sky and its light (`assets/sky_day.webp`) | https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky |
+| forest_ground_04 | the path (`assets/mc0`, `mn0`) | https://polyhaven.com/a/forest_ground_04 |
+| brown_mud_leaves_01 | soil under the flowers (`mc1`, `mn1`) | https://polyhaven.com/a/brown_mud_leaves_01 |
+| sparse_grass | grassy ground (`mc2`, `mn2`) | https://polyhaven.com/a/sparse_grass |
+| bark_brown_02 | tree bark (`mc3`, `mn3`) | https://polyhaven.com/a/bark_brown_02 |
+| medieval_blocks_03 | castle walls (`kc0`, `kn0`) | https://polyhaven.com/a/medieval_blocks_03 |
+| rock_08 | stone, statues, steps (`kc1`, `kn1`) | https://polyhaven.com/a/rock_08 |
+| weathered_brown_planks | wooden floors (`kc2`, `kn2`) | https://polyhaven.com/a/weathered_brown_planks |
+| dark_wood | furniture (`kc3`, `kn3`) | https://polyhaven.com/a/dark_wood |
+| grey_plaster_02 | room walls (`kc4`, `kn4`) | https://polyhaven.com/a/grey_plaster_02 |
+| roof_slates_03 | roofs (`kc5`, `kn5`) | https://polyhaven.com/a/roof_slates_03 |
+| marble_cliff_05 | cliffs of the islands (`kc6`, `kn6`) | https://polyhaven.com/a/marble_cliff_05 |
+| rough_linen | cloth (`kc7`, `kn7`) | https://polyhaven.com/a/rough_linen |
+| rusty_metal_02 | old metal (`kc8`, `kn8`) | https://polyhaven.com/a/rusty_metal_02 |
+| island_tree_01, island_tree_02 | trees | https://polyhaven.com |
+| celandine_01, fern_02, flower_heliophila, flower_ursinia, periwinkle_plant | small flowers and ferns | https://polyhaven.com |
+
+The tulips, lilies, roses, sunflowers, hydrangeas, lace flowers, computers, hills and far trees come from our own dream video.
+
+## Not CC0, but also free to use and sell
+
+| What | Where | Licence |
+|---|---|---|
+| Microsoft Rocketbox bodies and hands | people, your hands | MIT, Copyright (c) Microsoft Corporation. This line has to stay with the game. |
+
+`tx0`-`tx3` (castle stone, plaster, wood) and the furniture are Poly Haven models from the Dream World project (CC0).
+
+
+Voices were made with Qwen3-TTS (Apache License 2.0). Music and sounds are our own.
 
 --- three.js ---
 The MIT License
